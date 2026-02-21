@@ -1,6 +1,6 @@
 * {
-    padding: 0px;
-    margin: 0px;
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
@@ -9,7 +9,7 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: #667eea;
     font-family: 'Roboto Flex', sans-serif;
 }
 
@@ -30,9 +30,7 @@ body {
     font-size: 28px;
     color: #fff;
     text-transform: uppercase;
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
     margin: 5px 0;
-    letter-spacing: 2px;
     font-variation-settings: 'wght' 900;
     animation: fontWeight 3s ease-in-out infinite;
 }
@@ -41,14 +39,12 @@ body {
     font-size: 14px;
     color: #ffe4b5;
     font-style: italic;
-    margin-bottom: 8px;
     font-variation-settings: 'wght' 400;
     animation: companyFade 2.5s ease-in-out infinite;
 }
 
 img {
     height: 140px;
-    margin: 8px 0;
     animation: imageBounce 2s ease-in-out infinite;
 }
 
@@ -58,13 +54,8 @@ img {
     background-color: #ff0000;
     padding: 10px 25px;
     border-radius: 50px;
-    display: inline-block;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-    box-shadow: 0 5px 15px rgba(255, 0, 0, 0.6);
-    letter-spacing: 3px;
     font-variation-settings: 'wght' 700;
     animation: priceAnimate 2s ease-in-out infinite;
-    margin-top: 5px;
 }
 
 .price span {
@@ -92,7 +83,6 @@ img {
         transform: translateY(-10px);
     }
 }
-
 
 
 @keyframes fontWeight {
